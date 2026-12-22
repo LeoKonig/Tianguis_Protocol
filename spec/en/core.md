@@ -430,7 +430,7 @@ The network can distribute proprietary games. The protocol cannot change that, b
 
 ## Anonymous purchases and anti-censorship
 
-The protocol never requires a player to identify themselves to buy, download or keep a title, and no third party can take it away afterwards. Anonymous payment and download are optional for each stall, but strongly recommended. This section closes the gaps that turn other stores, such as Kindle, into instruments of surveillance and dependency.
+The protocol never requires a player to identify themselves to buy, download or keep a title, and no third party can take it away afterwards. Anonymous payment and download are optional for each stall, but strongly recommended. This section closes the gaps that turn other stores into instruments of surveillance and dependency.
 
 **What the protocol already guarantees**
 

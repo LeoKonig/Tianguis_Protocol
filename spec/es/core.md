@@ -428,7 +428,7 @@ La red puede distribuir juegos privativos. El protocolo no puede cambiar eso, pe
 
 ## Compras anónimas y anticensura
 
-El protocolo nunca exige que un jugador se identifique para comprar, descargar o conservar un título, y ningún tercero puede quitárselo después. Pagar y descargar de forma anónima es opcional para cada puesto, pero muy recomendado. Esta sección cierra los huecos que hacen de otras tiendas, como Kindle, un mecanismo de vigilancia y dependencia.
+El protocolo nunca exige que un jugador se identifique para comprar, descargar o conservar un título, y ningún tercero puede quitárselo después. Pagar y descargar de forma anónima es opcional para cada puesto, pero muy recomendado. Esta sección cierra los huecos que hacen de otras tiendas un mecanismo de vigilancia y dependencia.
 
 **Lo que ya garantiza el protocolo**
 

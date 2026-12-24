@@ -27,6 +27,6 @@ Los cambios normativos se proponen como **TIP** (Tianguis Improvement Proposal):
 
 ## Mantenedores
 
-- Leonardo Arturo Gómez Garduño (Estudio Zimapanio): fundador.
+- Leonardo Arturo Gómez Garduño (Estudio Zimapanio): miembro fundador.
 
 Se sumarán mantenedores de organizaciones distintas a medida que crezca el proyecto, para que ninguna controle la especificación sola.
